@@ -1,0 +1,55 @@
+html
+  head
+    title Add Contact
+
+  body
+
+    h1 Add Contact
+
+    form(
+      action="/update-cobj"
+      method="POST"
+    )
+
+      br
+
+      label First Name
+
+      br
+
+      input(
+        type="text"
+        name="name"
+        required
+      )
+
+      br
+      br
+
+      label Last Name
+
+      br
+
+      input(
+        type="text"
+        name="genre"
+        required
+      )
+
+      br
+      br
+
+      label Email
+
+      br
+
+      input(
+        type="email"
+        name="rating"
+        required
+      )
+
+      br
+      br
+
+      button(type="submit") Submit

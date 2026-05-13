@@ -1,0 +1,29 @@
+doctype html
+html
+  head
+    title Homepage
+    link(
+      rel="stylesheet",
+      href="/css/style.css"
+    )
+
+  body
+
+    h1 Custom Object Records
+
+    a(href="/update-cobj")
+      button Add Record
+
+    table
+
+      tr
+        th Name
+        th Genre
+        th Rating
+
+      each record in records
+
+        tr
+          td= record.properties.name
+          td= record.properties.genre
+          td= record.properties.rating
